@@ -83,16 +83,16 @@ export function AppSidebar() {
             <DropdownMenu>
               <DropdownMenuTrigger
                 render={
-                  <SidebarMenuButton className="cursor-pointer" tooltip={user.name} />
+                  <SidebarMenuButton className="cursor-pointer" tooltip={user?.name ?? ''} />
                 }
               >
                 <Avatar className="size-6">
                   <AvatarFallback className="text-xs">
-                    {user.name.charAt(0)}
+                    {user?.name.charAt(0) ?? '?'}
                   </AvatarFallback>
                 </Avatar>
                 <div className="flex flex-col text-left text-xs group-data-[collapsible=icon]:hidden flex-1 min-w-0">
-                  <span className="font-medium truncate">{user.name}</span>
+                  <span className="font-medium truncate">{user?.name ?? ''}</span>
                   <span className="text-muted-foreground">총무</span>
                 </div>
                 <ChevronsUpDown className="ml-auto size-4 opacity-50 group-data-[collapsible=icon]:hidden" />
