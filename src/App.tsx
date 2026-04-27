@@ -4,6 +4,7 @@ import { Toaster } from 'sonner';
 import { queryClient } from '@/lib/queryClient';
 import { AppLayout } from '@/components/shared/AppLayout';
 import { AdminRoute } from '@/components/shared/AdminRoute';
+import { LoginPage } from '@/pages/LoginPage';
 import { DashboardPage } from '@/pages/DashboardPage';
 import { ProfilePage } from '@/pages/ProfilePage';
 import { ROUTES } from '@/constants/routes';
@@ -21,7 +22,7 @@ export default function App() {
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <Routes>
-          <Route path={ROUTES.LOGIN} element={<PlaceholderPage title="로그인" />} />
+          <Route path={ROUTES.LOGIN} element={<LoginPage />} />
           <Route path={ROUTES.REGISTER} element={<PlaceholderPage title="회원가입" />} />
 
           <Route element={<AppLayout />}>
